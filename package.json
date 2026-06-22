@@ -1,8 +1,11 @@
 {
   "name": "@mapvina/mapvina-gl-style-spec",
   "description": "a specification for mapvina styles",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "MapVina",
+  "publishConfig": {
+    "access": "public"
+  },
   "keywords": [
     "mapvina",
     "mapvina-gl",
