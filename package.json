@@ -55,7 +55,7 @@
     "bin"
   ],
   "dependencies": {
-    "@mapbox/jsonlint-lines-primitives": "~2.0.2",
+    "@mapbox/jsonlint-lines-primitives": "~2.0.3",
     "@mapbox/unitbezier": "^0.0.1",
     "json-stringify-pretty-compact": "^4.0.0",
     "minimist": "^1.2.8",
