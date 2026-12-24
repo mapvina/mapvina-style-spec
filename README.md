@@ -6,7 +6,7 @@
 # MapVina Style Specification & Utilities
 
 [![NPM Version](https://badge.fury.io/js/@mapvina%2Fmapvina-gl-style-spec.svg)](https://npmjs.org/package/@mapvina/mapvina-gl-style-spec)
-[![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg?style=flat)](LICENSE.txt) [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](https://opensource.org/licenses/BSD-3-Clause) [![codecov](https://codecov.io/gh/mapvina/mapvina-style-spec/branch/main/graph/badge.svg)](https://codecov.io/gh/mapvina/mapvina-style-spec)
+[![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg?style=flat)](LICENSE.txt) [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](https://github.com/mapvina/mapvina-style-spec/pulls)
 
 This repository contains code and reference files that define the MapVina style specification and provides some utilities for working with MapVina styles.
 
@@ -20,7 +20,7 @@ We aim to avoid breaking changes in the MapVina style specification because it m
 
 ## Documentation
 
-The [documentation](https://mapvina.io/github/mapvina-style-spec) of the style specification also lives in this repository.
+The [documentation](docs/) of the style specification also lives in this repository.
 We use [Zensical](https://www.zensical.org/).
 
 To work on the documentation locally, you need to start Zensical. When you have Docker installed and running, you can use:
